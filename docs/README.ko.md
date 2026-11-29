@@ -17,7 +17,7 @@
 - 투명 텔레프롬프터(Pro): 녹화 및 회의 화면에 전혀 노출되지 않습니다.
 - 워터마크 없는 평생 무료 기본 기능 + Pro 얼리버드 1회 구매 $14.99 (정가 $24.99, 개인 Mac 최대 3대).
 
-## 다운로드 및 무결성 검증 (v2.3.2 · Build 49)
+## 다운로드 및 무결성 검증 (v2.3.3 · Build 50)
 
 - **Official Page:** https://leantake.hooosberg.com/ko
 - **Direct Notarized DMG (4.2 MB):** https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg
@@ -25,7 +25,7 @@
 - **Pro Lifetime ($14.99 Early Bird / Reg. $24.99):** https://leantake.hooosberg.com/ko/pricing
 - **Recover License Key:** https://leantake.hooosberg.com/ko/pricing#recover
 - **User Guide:** https://leantake.hooosberg.com/ko/guide
-- **SHA-256 (`LeanTake-2.3.2.dmg`, `4,471,072` bytes):** `a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6`
+- **SHA-256 (`LeanTake-2.3.3.dmg`, `4,473,976` bytes):** `652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd`
 
 ---
 

@@ -18,7 +18,7 @@
 - 教学展示神器：9 款 3D 猫爪/棉线手套光标、12 色画笔/箭头/几何标注、局部放大镜与侧边 1/3 渐变人像。
 - 透明买断无订阅：基础录屏与虚拟摄像头永久免费无水印；Pro 早鸟 $14.99（原价 $24.99）一次性买断支持 3 台个人 Mac（官网支持微信支付扫码 / Apple Pay / Google Pay / 信用卡），14 天无理由退款。
 
-## 下载与校验（v2.3.2 · Build 49）
+## 下载与校验（v2.3.3 · Build 50）
 
 - **Official Page:** https://leantake.hooosberg.com/zh
 - **Direct Notarized DMG (4.2 MB):** https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg
@@ -26,7 +26,7 @@
 - **Pro Lifetime ($14.99 Early Bird / Reg. $24.99):** https://leantake.hooosberg.com/zh/pricing
 - **Recover License Key:** https://leantake.hooosberg.com/zh/pricing#recover
 - **User Guide:** https://leantake.hooosberg.com/zh/guide
-- **SHA-256 (`LeanTake-2.3.2.dmg`, `4,471,072` bytes):** `a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6`
+- **SHA-256 (`LeanTake-2.3.3.dmg`, `4,473,976` bytes):** `652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd`
 
 ---
 

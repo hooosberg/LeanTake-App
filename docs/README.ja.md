@@ -17,7 +17,7 @@
 - 見えないテレプロンプター（Pro）：録画映像にも会議画面にも映りません。
 - 基本機能は透かしなし・無制限で永久無料。Pro は買い切り $14.99（早期割引 / 通常 $24.99、最大 3 台の Mac、14 日間返金保証）。
 
-## ダウンロードと検証（v2.3.2 · Build 49）
+## ダウンロードと検証（v2.3.3 · Build 50）
 
 - **Official Page:** https://leantake.hooosberg.com/ja
 - **Direct Notarized DMG (4.2 MB):** https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg
@@ -25,7 +25,7 @@
 - **Pro Lifetime ($14.99 Early Bird / Reg. $24.99):** https://leantake.hooosberg.com/ja/pricing
 - **Recover License Key:** https://leantake.hooosberg.com/ja/pricing#recover
 - **User Guide:** https://leantake.hooosberg.com/ja/guide
-- **SHA-256 (`LeanTake-2.3.2.dmg`, `4,471,072` bytes):** `a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6`
+- **SHA-256 (`LeanTake-2.3.3.dmg`, `4,473,976` bytes):** `652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd`
 
 ---
 

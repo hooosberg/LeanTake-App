@@ -1,6 +1,6 @@
 # LeanTake (恰录) — 4.2 MB Native macOS Screen Recorder & Free Virtual Camera
 
-> **Official Website:** [leantake.hooosberg.com](https://leantake.hooosberg.com/) · **Direct Notarized DMG:** [Download v2.3.2 (4.2 MB)](https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg) · **Product Hunt:** [#12 Product of the Day](https://www.producthunt.com/products/leantake)
+> **Official Website:** [leantake.hooosberg.com](https://leantake.hooosberg.com/) · **Direct Notarized DMG:** [Download v2.3.3 (4.2 MB)](https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg) · **Product Hunt:** [#12 Product of the Day](https://www.producthunt.com/products/leantake)
 
 [English](README.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-Hant.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt-BR.md) · [Русский](docs/README.ru.md) · [العربية](docs/README.ar.md)
 
@@ -55,15 +55,15 @@ Stronger than macOS built-in recording (`⌘⇧5`), and drastically lighter than
 
 ---
 
-## Download & Verification (v2.3.2 · Build 49)
+## Download & Verification (v2.3.3 · Build 50)
 
 - **System Requirements:** macOS 15.0+ (Apple Silicon M1/M2/M3/M4)
 - **Official Site Download:** [https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg](https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg)
-- **GitHub Release Mirror:** [Releases v2.3.2](https://github.com/hooosberg/LeanTake-App/releases/latest)
+- **GitHub Release Mirror:** [Releases v2.3.3](https://github.com/hooosberg/LeanTake-App/releases/latest)
 - **Signing & Notarization:** Signed with Apple Developer ID (`Yuanbo Hu`, Team `STWPBZG6S7`) and notarized + stapled by Apple
-- **SHA-256 (`LeanTake-2.3.2.dmg` / `4,471,072` bytes):**
+- **SHA-256 (`LeanTake-2.3.3.dmg` / `4,473,976` bytes):**
   ```text
-  a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6
+  652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd
   ```
 
 ---

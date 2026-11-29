@@ -17,7 +17,7 @@
 - 隱形提詞器（Pro）：僅講者自己可見，完全不進入錄影或會議畫面。
 - 永久免費無浮水印 + 一次買斷 Pro（早鳥 $14.99，原價 $24.99），最多授權 3 台個人 Mac，14 天退款保障。
 
-## 下載與校驗（v2.3.2 · Build 49）
+## 下載與校驗（v2.3.3 · Build 50）
 
 - **Official Page:** https://leantake.hooosberg.com/zh-hant
 - **Direct Notarized DMG (4.2 MB):** https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg
@@ -25,7 +25,7 @@
 - **Pro Lifetime ($14.99 Early Bird / Reg. $24.99):** https://leantake.hooosberg.com/zh-hant/pricing
 - **Recover License Key:** https://leantake.hooosberg.com/zh-hant/pricing#recover
 - **User Guide:** https://leantake.hooosberg.com/zh-hant/guide
-- **SHA-256 (`LeanTake-2.3.2.dmg`, `4,471,072` bytes):** `a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6`
+- **SHA-256 (`LeanTake-2.3.3.dmg`, `4,473,976` bytes):** `652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd`
 
 ---
 

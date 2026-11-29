@@ -17,7 +17,7 @@ Aplicativo nativo Swift de 4,2 MB para macOS 15.0+ (Apple Silicon) sem fila de e
 - Teleprompter invisível no nível do sistema (Pro).
 - Gratuito para sempre sem marca d'água · Pro pagamento único $14.99 Early Bird (de $24.99) para até 3 Macs.
 
-## Download e verificação (v2.3.2 · Build 49)
+## Download e verificação (v2.3.3 · Build 50)
 
 - **Official Page:** https://leantake.hooosberg.com/pt
 - **Direct Notarized DMG (4.2 MB):** https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg
@@ -25,7 +25,7 @@ Aplicativo nativo Swift de 4,2 MB para macOS 15.0+ (Apple Silicon) sem fila de e
 - **Pro Lifetime ($14.99 Early Bird / Reg. $24.99):** https://leantake.hooosberg.com/pt/pricing
 - **Recover License Key:** https://leantake.hooosberg.com/pt/pricing#recover
 - **User Guide:** https://leantake.hooosberg.com/pt/guide
-- **SHA-256 (`LeanTake-2.3.2.dmg`, `4,471,072` bytes):** `a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6`
+- **SHA-256 (`LeanTake-2.3.3.dmg`, `4,473,976` bytes):** `652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd`
 
 ---
 

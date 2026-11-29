@@ -17,7 +17,7 @@ Application native Swift de 4,2 Mo pour macOS 15.0+ (Apple Silicon) sans attente
 - Téléprompteur invisible masqué de l’enregistrement et du partage d’écran (Pro).
 - Version gratuite illimitée sans filigrane · Pro achat unique $14.99 (au lieu de $24.99) jusqu’à 3 Macs.
 
-## Téléchargement et vérification (v2.3.2 · Build 49)
+## Téléchargement et vérification (v2.3.3 · Build 50)
 
 - **Official Page:** https://leantake.hooosberg.com/fr
 - **Direct Notarized DMG (4.2 MB):** https://leantake.hooosberg.com/downloads/leantake/LeanTake.dmg
@@ -25,7 +25,7 @@ Application native Swift de 4,2 Mo pour macOS 15.0+ (Apple Silicon) sans attente
 - **Pro Lifetime ($14.99 Early Bird / Reg. $24.99):** https://leantake.hooosberg.com/fr/pricing
 - **Recover License Key:** https://leantake.hooosberg.com/fr/pricing#recover
 - **User Guide:** https://leantake.hooosberg.com/fr/guide
-- **SHA-256 (`LeanTake-2.3.2.dmg`, `4,471,072` bytes):** `a98745f478cebcbfc5ce98cf37119d9e80ebd0674c239af2bd981c0dd00573a6`
+- **SHA-256 (`LeanTake-2.3.3.dmg`, `4,473,976` bytes):** `652c8d81a65010791157432a16b52364e2d71066b8a1412730805ca7c4c987cd`
 
 ---
 
